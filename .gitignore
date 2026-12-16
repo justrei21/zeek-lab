@@ -1,0 +1,23 @@
+# Bỏ qua file bắt gói tin dung lượng lớn
+*.pcap
+*.pcapng
+*.cap
+
+# Bỏ qua log & trạng thái runtime của Zeek (giữ lại zeek/samples/)
+zeek/logs/
+*.log
+.state/
+spool/
+.zeek-test/
+
+# Bỏ qua dữ liệu volume Docker / SIEM & biến môi trường bí mật
+siem/data/
+siem/esdata/
+siem/loki-data/
+.env
+
+# Bỏ qua file tạm của hệ điều hành & IDE cá nhân
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
